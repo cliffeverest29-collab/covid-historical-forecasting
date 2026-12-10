@@ -3,7 +3,7 @@
 A retrospective study and short-term forecasting benchmark using the archived Johns Hopkins University CSSE dataset.
 
 ## What It Does
-* **Cleans & Reshapes Data:** Unpivots wide CSVs (`pandas.melt()`), aggregates subnational rows by country without double-counting, and clips negative daily revision anomalies.
+* **Cleans & Reshapes Data:** Unpivots wide CSVs, aggregates subnational rows by country without double-counting and clips negative daily revision anomalies.
 * **Tracks Trends:** Computes backward-looking 7-day rolling averages and standard deviations to smooth weekend reporting dips without future data leakage.
 * **Benchmarks Models:** Evaluates `ARIMA(1, 1, 1)` against Naive and 7-Day Rolling baselines on a strict 7–14 day chronological holdout.
 
